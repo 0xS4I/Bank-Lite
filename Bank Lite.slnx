@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="BankLite.App/BankLite.App.csproj" Id="aba847a8-f7c8-4c8c-a289-948824217afa" />
   <Project Path="BankLite.Core/BankLite.Core.csproj" Id="13cc9cff-c333-4efa-88fd-0add0fcfb445" />
+  <Project Path="BankLite.Tests/BankLite.Tests.csproj" Id="8331bea7-cff3-4402-9df7-27a58e598f98" />
 </Solution>
